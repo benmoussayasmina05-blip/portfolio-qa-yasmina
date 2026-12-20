@@ -1,0 +1,15 @@
+
+[
+  {
+    "image": "test.png",
+    "title": "724 Events - Tests fonctionnels et automatisation",
+    "text": "Campagne de recette du site 724 Events : tests guidés et exploratoires, suivi des anomalies avec Jira, automatisation de scénarios UI et API avec Cypress, bilan de tests et décision NO GO.",
+    "link": "https://github.com/benmoussayasmina05-blip/724-events-tests-cypress"
+  },
+  {
+    "image": "gestion-de-projet.png",
+    "title": "TOMSEN - Stratégie et conception des tests",
+    "text": "Revue des exigences, élaboration d'une stratégie de tests basée sur les risques et conception d'un cahier de recette avec les cas de tests.",
+    "link": "https://github.com/benmoussayasmina05-blip/tomsen-strategie-tests"
+  }
+]
