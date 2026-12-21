@@ -26,7 +26,9 @@
 .bgimage {
     height: 100vh;
     max-height: 900px;
-    background: url("images/image1.webp");
+    
+background: linear-gradient(135deg, #0D1B2A 0%, #17324B 65%, #12473E 100%);
+
     background-color: #0D1B2A;
     background-size: cover;
     position: relative;
@@ -60,7 +62,9 @@
 .skillsText.card {
     min-height: 390px;
 height: auto;
-    cursor: pointer;
+    
+cursor: default;
+
 }
 .skillsText img {
     width: 100%;
@@ -78,12 +82,7 @@ height: auto;
 .card-title {
     text-align: center;
 }
-.card:hover .skillsIcon {
-    color: #008000;
-}
-.skillsText:hover {
-    border: 1px solid #008000;
-}
+
 
 /* portfolio */
 #portfolio p {
@@ -131,5 +130,22 @@ height: auto;
 
 #portfolio .row {
     justify-content: center;
+}
+
+@media (max-width: 576px) {
+    .hero_title {
+        font-size: 2.3rem;
+        line-height: 1.2;
+    }
+
+    .hero-text .d-flex {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-text .btn {
+        width: 80%;
+        max-width: 260px;
+    }
 }
 
