@@ -50,13 +50,19 @@ background: linear-gradient(135deg, #0D1B2A 0%, #17324B 65%, #12473E 100%);
 }
 
 /* about */
+
 .imageAboutPage {
-    width: 100%;
-}
-.imageAboutPage {
+    width: 280px;
+    height: 280px;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center 35%;
     border-radius: 50%;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
 }
+
 
 /* skills */
 .skillsText.card {
