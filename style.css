@@ -345,7 +345,16 @@ cursor: default;
     padding-top: 5rem;
     padding-bottom: 5rem;
 }
+/* Améliorer le contraste des liens de contact */
+#contact a {
+    color: #07539B;
+    text-decoration: underline;
+}
 
+#contact a:hover,
+#contact a:focus-visible {
+    color: #063B70;
+}
 /* Supprimer les bandes blanches entre les sections */
 
 #skills {
