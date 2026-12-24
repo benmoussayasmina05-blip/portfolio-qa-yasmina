@@ -418,5 +418,13 @@ cursor: default;
 .navbar .navbar-nav .nav-link:focus {
     color: #70D4AE;
 }
+/* Correction contraste WAVE - liens contact */
+#contact a {
+    color: #004080 !important;
+}
 
+#contact a:hover,
+#contact a:focus {
+    color: #002b59 !important;
+}
 
