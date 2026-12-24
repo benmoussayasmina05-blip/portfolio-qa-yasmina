@@ -41,7 +41,11 @@ function createSkillsFromJSON() {
                     <div class="card skillsText">
                         <div class="card-body">
                             
-<img src="./images/${item.image}" alt="${item.title}" />
+
+
+<i class="fa-solid ${['fa-list-check', 'fa-database', 'fa-robot', 'fa-diagram-project', 'fa-bug', 'fa-clipboard-check'][index]}" aria-hidden="true" style="display: block; text-align: center; font-size: 4rem; color: #167C74; margin: 12px 0;"></i>
+
+
 
                             
 <h3 class="card-title mt-3">${item.title}</h3>
@@ -77,20 +81,44 @@ function createPortfolioFromJSON() {
             data.forEach((item, index) => {
                 const card = document.createElement("div");
                 card.classList.add("col-lg-4", "mt-4");
-                card.innerHTML = `
-                    <div class="card portfolioContent">
-                    <img class="card-img-top" src="images/${item.image}" style="width:100%" alt="${item.title}">
-                    <div class="card-body">
-                        
-<h3 class="card-title">${item.title}</h3>
+                
+card.innerHTML = `
 
-                        <p class="card-text">${item.text}</p>
-                        <div class="text-center">
-                            <a href="${item.link}" class="btn btn-success">Lien</a>
-                        </div>
-                    </div>
-                </div>
-                `;
+<div class="card portfolioContent h-100">
+
+    
+<div class="text-center pt-4 pb-2">
+    <i class="fa-solid ${index === 0 ? 'fa-calendar-check' : 'fa-shield-halved'}"
+       aria-hidden="true"
+       style="font-size: 4rem; color: #167C74;"></i>
+</div>
+
+
+        <div class="card-body d-flex flex-column text-center">
+            <h3 class="card-title">${item.title}</h3>
+            <p class="card-text">${item.text}</p>
+
+            <div class="mt-auto">
+               
+${item.type === "modal" ? `
+    <button type="button"
+            class="btn btn-success"
+            onclick="document.getElementById('ugapModal').showModal()">
+        Découvrir la mission
+    </button>
+` : `
+    <a href="${item.link}"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-success">
+        Découvrir le projet
+    </a>
+`}
+
+            </div>
+        </div>
+    </div>
+`;
 
                 // Append the card to the current row
                 row.appendChild(card);
@@ -109,4 +137,8 @@ function createPortfolioFromJSON() {
 handleNavbarScroll();
 handleNavbarCollapse();
 createSkillsFromJSON();
+
+
 createPortfolioFromJSON();
+
+

@@ -23,13 +23,22 @@
     
 <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
 
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <!-- navbar -->
     <nav class="navbar navbar-expand-lg fixed-top navbar-dark navbarScroll">
         <div class="container">
-            <a class="navbar-brand" href="#">YB | QA</a>
+            <a class="navbar-brand" href="#">
+<img src="favicon.svg"
+     alt="Logo Yasmina Benmoussa QA"
+     width="48"
+     height="48">
+</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
                 aria-label="Toggle navigation">
@@ -47,7 +56,7 @@
                         <a class="nav-link" href="#skills">Compétences</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                        <a class="nav-link" href="#portfolio">Projets</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#contact">Contactez-moi</a>
@@ -59,37 +68,96 @@
     </nav>
 <main>
     <!-- main banner -->
-    <section class="bgimage" id="home">
-        
-            <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 hero-text">
-                    
+    
+    
+    
+   
+<section class="bgimage hero-qa" id="home">
+    <div class="container">
+        <div class="row align-items-center g-5">
 
-<h1 class="hero_title">Yasmina Benmoussa</h1>
-<h2 class="hero_desc">QA Engineer Senior | 7 ans d'expérience</h2>
-<p class="text-white mt-3">
-    Tests fonctionnels · API & SQL · Automatisation Cypress
+            <div class="col-lg-7 hero-qa__copy">
+                <p class="hero-qa__eyebrow">
+                    YASMINA BENMOUSSA · QA ENGINEER SENIOR
+                </p>
+
+                <h1 class="hero-qa__title">
+                    Je sécurise vos mises en production.
+                </h1>
+
+                
+<p class="hero-qa__lead">
+    Tests fonctionnels · API &amp; SQL
+    <br>
+    <strong>Automatisation des tests</strong>
+    <br>
+    Cypress · Selenium · Playwright
 </p>
 
 
-<div class="mt-4 d-flex flex-wrap justify-content-center gap-3">
-    <a href="#portfolio" class="btn btn-success">
-        Voir mes projets
-    </a> 
-<a href="CV_Yasmina_Benmoussa_Portfolio_QA.pdf"
-   class="btn btn-light" download>
-    Télécharger mon CV
-</a>
+                <p class="hero-qa__sectors">
+                    Assurance · Banque · Secteur public
+                </p>
 
-    <a href="#contact" class="btn btn-outline-light">
-        Me contacter
-    </a>
-</div>
+                <div class="hero-qa__buttons d-flex flex-wrap gap-3">
+                    <a href="#portfolio" class="btn btn-success">
+                        Voir mes projets
+                    </a>
 
+                    <a href="CV_Yasmina_Benmoussa_Portfolio_QA.pdf"
+                       class="btn btn-light" download>
+                        Télécharger mon CV
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline-light">
+                        Me contacter
+                    </a>
+                </div>
+
+                <dl class="hero-qa__stats">
+                    <div>
+                        <dt>7 ans</dt>
+                        <dd>d'expérience QA</dd>
+                    </div>
+                    <div>
+                        <dt>3 secteurs</dt>
+                        <dd>Assurance, banque, public</dd>
+                    </div>
+                    <div>
+                        <dt>3 outils</dt>
+                        <dd>Cypress · Selenium · Playwright</dd>
+                    </div>
+                </dl>
+            </div>
+
+            <div class="col-lg-5 d-none d-lg-block">
+                <div class="hero-qa__testcard" aria-hidden="true">
+                    <div class="hero-qa__testbar">
+                        <span class="hero-qa__dots">● ● ●</span>
+                        Exécution des tests
+                    </div>
+
+                    
+
+<ul>
+    <li class="ok">Tests fonctionnels et parcours utilisateur</li>
+    <li class="ok">Recette métier (UAT)</li>
+    <li class="ok">Tests API et vérification SQL</li>
+    <li class="ok">Automatisation des tests – Cypress, Selenium, Playwright</li>
+    <li class="fix">Anomalies corrigées et retestées</li>
+</ul>
+
+
+                    <p class="hero-qa__testfoot">
+                        ✓ Exemple de contrôle qualité
+                    </p>
                 </div>
             </div>
+
         </div>
-    </section>
+    </div>
+</section>
+
 
     <!-- about section-->
     <section id="about">
@@ -182,50 +250,118 @@
     <section id="contact">
         <div class="container mt-3 contactContent">
             <h2 class="text-center">Contactez-moi</h2>
-            <div class="row">
-                <div class="col-lg-4 mt-4 contactColumn">
-                    <i class="fa-solid fa-phone fa-4x"></i>
-                    <h3>Téléphone</h3>
-                    <p>Disponible sur demande</p>
-                </div>
-                <div class="col-lg-4 mt-4 contactColumn">
-                    <i class="fa-regular fa-envelope fa-4x"></i>
-                    <h3>Adresse email</h3>
-                    
+            
+<div class="row">
 
-<p>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=benmoussayasmina05@gmail.com" target="_blank" rel="noopener noreferrer">
-    Envoyer un email via Gmail
-  </a>
-</p>
+    <div class="col-lg-3 col-md-6 mt-4 contactColumn">
+        <i class="fa-solid fa-phone fa-4x" aria-hidden="true"></i>
+        <h3>Téléphone</h3>
+        <p>Disponible sur demande</p>
+    </div>
 
-                </div>
-                <div class="col-lg-4 mt-4 contactColumn">
-                    <i class="fa-brands fa-linkedin-in fa-4x"></i>
-                    <h3>LinkedIn</h3>
-                    
-<p>
-  <a href="https://www.linkedin.com/in/yasmina-benmoussa-0457a830b/" target="_blank" rel="noopener noreferrer">
-    Mon profil LinkedIn
-  </a>
-</p> 
-<p class="mt-3">
-    <a href="https://github.com/benmoussayasmina05-blip"
-       target="_blank" rel="noopener noreferrer">
-        <i class="fa-brands fa-github" aria-hidden="true"></i>
-        Mon GitHub
-    </a>
-</p>
+    <div class="col-lg-3 col-md-6 mt-4 contactColumn">
+        <i class="fa-regular fa-envelope fa-4x" aria-hidden="true"></i>
+        <h3>Adresse email</h3>
+        <p>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=benmoussayasmina05@gmail.com"
+               target="_blank" rel="noopener noreferrer">
+                Envoyer un email via Gmail
+            </a>
+        </p>
+    </div>
 
+    <div class="col-lg-3 col-md-6 mt-4 contactColumn">
+        <i class="fa-brands fa-linkedin-in fa-4x" aria-hidden="true"></i>
+        <h3>LinkedIn</h3>
+        <p>
+            <a href="https://www.linkedin.com/in/yasmina-benmoussa-0457a830b/"
+               target="_blank" rel="noopener noreferrer">
+                Mon profil LinkedIn
+            </a>
+        </p>
+    </div>
 
-                </div>
-            </div>
-        </div>
+    <div class="col-lg-3 col-md-6 mt-4 contactColumn">
+        <i class="fa-brands fa-github fa-4x" aria-hidden="true"></i>
+        <h3>GitHub</h3>
+        <p>
+            <a href="https://github.com/benmoussayasmina05-blip"
+               target="_blank" rel="noopener noreferrer">
+                Mon GitHub
+            </a>
+        </p>
+    </div>
+
+</div>
+</div>
+
     </section>
 </main>
     <!-- load javascript after loading all html content -->
     <script src="script/script.js"></script>
 
+
+<!-- Fenêtre de présentation de la mission UGAP -->
+<dialog id="ugapModal"
+        aria-labelledby="ugapModalTitle"
+        style="width: min(720px, 92vw);
+               max-height: 85vh;
+               overflow-y: auto;
+               border: none;
+               border-radius: 16px;
+               padding: 30px;
+               color: #0D1B2A;
+               box-shadow: 0 15px 50px rgba(0,0,0,0.3);">
+
+    <form method="dialog" class="text-end mb-3">
+        <button type="submit" class="btn btn-outline-secondary">
+            Fermer ×
+        </button>
+    </form>
+
+    <h2 id="ugapModalTitle" class="h3 mb-4">
+        UGAP – Tests des parcours métiers
+    </h2>
+
+    <h3 class="h5">Contexte</h3>
+    <p>
+        Validation des évolutions d'applications métier
+        dans le secteur des marchés publics.
+    </p>
+
+    <h3 class="h5 mt-4">Projet 1 – Parcours devis et commandes</h3>
+    <p>
+        
+Tests fonctionnels des parcours de demande de devis,
+de consultation et de validation des devis, ainsi que
+des parcours de commandes. Vérification des règles métier,
+des données et des échanges entre les différents acteurs.
+
+    </p>
+
+    <h3 class="h5 mt-4">Projet 2 – Parcours de réexamen</h3>
+    <p>
+        Validation fonctionnelle du processus de réexamen
+        lié à l'intégration d'un nouvel éditeur
+        dans un marché public de l'UGAP.
+    </p>
+
+    <h3 class="h5 mt-4">Mes contributions QA</h3>
+    <p>
+        Analyse des exigences, conception et exécution
+        des cas de tests, suivi des anomalies,
+        tests de non-régression et accompagnement
+        des recettes métier.
+    </p>
+
+    <p><strong>Outils :</strong> Jira, Postman et SQL.</p>
+
+    <p>
+        <strong>Contribution :</strong>
+        Validation des évolutions et sécurisation
+        des mises en production.
+    </p>
+</dialog>
 </body>
 
 </html>

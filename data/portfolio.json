@@ -3,13 +3,26 @@
   {
     "image": "test.png",
     "title": "724 Events - Tests fonctionnels et automatisation",
-    "text": "Campagne de recette du site 724 Events : tests guidés et exploratoires, suivi des anomalies avec Jira, automatisation de scénarios UI et API avec Cypress, bilan de tests et décision NO GO.",
+    "text": "Campagne de tests fonctionnels guidés et exploratoires, suivi des anomalies avec Jira et automatisation de scénarios UI et API avec Cypress. Résultat : 68,9 % de tests réussis et décision NO GO.",
     "link": "https://github.com/benmoussayasmina05-blip/724-events-tests-cypress"
   },
   {
     "image": "gestion-de-projet.png",
     "title": "TOMSEN - Stratégie et conception des tests",
-    "text": "Revue des exigences, élaboration d'une stratégie de tests basée sur les risques et conception d'un cahier de recette avec les cas de tests.",
+    "text": "Revue des exigences, élaboration d'une stratégie de tests basée sur les risques et conception d'un cahier de recette comprenant les cas de tests.",
     "link": "https://github.com/benmoussayasmina05-blip/tomsen-strategie-tests"
+  },
+  {
+    "title": "UGAP - Tests des parcours métiers",
+    "text": "Recette fonctionnelle des parcours devis et commandes et du processus de réexamen lié à l'intégration d'un nouvel éditeur dans un marché public.",
+    "type": "modal",
+    "details": {
+      "contexte": "Tests et validation des évolutions d'applications métier dans le secteur des marchés publics.",
+      "projet1": "Parcours devis et commandes : validation des fonctionnalités métier, contrôle des données et vérification des échanges entre les différents acteurs.",
+      "projet2": "Parcours de réexamen : tests fonctionnels du processus de réexamen lié à l'intégration d'un nouvel éditeur dans un marché public UGAP.",
+      "missions": "Analyse des exigences, conception et exécution des cas de tests, suivi des anomalies, tests de non-régression et accompagnement des recettes métier.",
+      "outils": "Jira, Postman et SQL.",
+      "contribution": "Participation à la validation des évolutions, au suivi de la qualité et à la sécurisation des mises en production."
+    }
   }
 ]

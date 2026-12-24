@@ -1,38 +1,33 @@
-[
-    {
-       
-"image": "test.png",
-"title": "Tests fonctionnels et recette",
-"text": "Analyse des exigences, conception et exécution des cas de test, tests exploratoires, suivi des anomalies et validation des corrections."
-},
-    {
-        
-"image": "test.png",
-"title": "Tests API et SQL",
-"text": "Conception et exécution de tests API avec Postman, vérification des réponses HTTP, contrôle des données et requêtes SQL."
 
-    },
-    {
-        
-"image": "test.png",
-"title": "Automatisation des tests",
-"text": "Automatisation des tests logiciels avec Cypress, Selenium et Playwright. Conception et exécution de scénarios de tests web, UI et API."
-},
-    {
-        "image": "gestion-de-projet.png",
-        
-"title": "Stratégie et pilotage des tests",
-"text": "Élaboration de stratégies de tests, planification et pilotage des campagnes de recette, suivi des indicateurs qualité (KPI), analyse des risques et recommandations GO/NO GO."
-},
-    {
-        "image": "optimisation-et-debug.png",
-        
-"title": "Gestion des anomalies et suivi qualité",
-"text": "Identification, qualification et suivi des anomalies avec Jira, analyse des résultats de tests, vérification des corrections et suivi de la qualité logicielle."
-},
-    {
-    "image": "test.png",   
-"title": "Recette métier et non-régression",
-"text": "Préparation et exécution des tests de recette utilisateur (UAT), validation des parcours métiers, tests de non-régression et vérification des fonctionnalités avant mise en production."
-}
+[
+  {
+    "image": "test.png",
+    "title": "Tests fonctionnels et recette",
+    "text": "Analyse des exigences, conception et exécution des cas de test, tests exploratoires, suivi des anomalies et validation des corrections."
+  },
+  {
+    "image": "js.jpg",
+    "title": "Tests API et SQL",
+    "text": "Conception et exécution de tests API avec Postman, vérification des réponses HTTP, contrôle des données et requêtes SQL."
+  },
+  {
+    "image": "react.jpg",
+    "title": "Automatisation des tests",
+    "text": "Automatisation des tests logiciels avec Cypress, Selenium et Playwright. Conception et exécution de scénarios de tests web, UI et API."
+  },
+  {
+    "image": "gestion-de-projet.png",
+    "title": "Stratégie et pilotage des tests",
+    "text": "Élaboration de stratégies de tests, planification et pilotage des campagnes de recette, suivi des indicateurs qualité (KPI), analyse des risques et recommandations GO/NO GO."
+  },
+  {
+    "image": "optimisation-et-debug.png",
+    "title": "Gestion des anomalies et suivi qualité",
+    "text": "Identification, qualification et suivi des anomalies avec Jira, analyse des résultats de tests, vérification des corrections et suivi de la qualité logicielle."
+  },
+  {
+    "image": "test.png",
+    "title": "Recette métier et non-régression",
+    "text": "Préparation et exécution des tests de recette utilisateur (UAT), validation des parcours métiers, tests de non-régression et vérification des fonctionnalités avant mise en production."
+  }
 ]

@@ -4,8 +4,8 @@
 #skills,
 #portfolio,
 #contact {
-    margin-top: 4rem;
-    padding-top: 4rem;
+   display: flow-root; 
+    
 }
 #about h2,
 #skills h2,
@@ -52,8 +52,8 @@ background: linear-gradient(135deg, #0D1B2A 0%, #17324B 65%, #12473E 100%);
 /* about */
 
 .imageAboutPage {
-    width: 280px;
-    height: 280px;
+    width: 220px;
+    height: 220px;
     max-width: 100%;
     object-fit: cover;
     object-position: center 35%;
@@ -154,4 +154,260 @@ cursor: default;
         max-width: 260px;
     }
 }
+
+/* Fond de la section À propos */
+#about {
+    background-color: #F2F6F8;
+}
+
+/* Fond de la section Compétences */
+#skills {
+    background-color: #EAF1F5;
+    margin-top: 0;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/* Cartes de compétences : ombres douces */
+#skills .skillsText.card {
+    background-color: #FFFFFF;
+    border: 1px solid rgba(13, 27, 42, 0.08);
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(13, 27, 42, 0.08);
+}
+
+
+/* Cartes de la section Mes projets */
+#portfolio .portfolioContent.card {
+    display: flex;
+    flex-direction: column;
+    min-height: 470px;
+    background-color: #FFFFFF;
+    border: 1px solid rgba(13, 27, 42, 0.08);
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(13, 27, 42, 0.08);
+    overflow: hidden;
+}
+
+/* Organisation du contenu des cartes */
+#portfolio .portfolioContent .card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 24px;
+}
+
+/* Boutons alignés en bas avec espacement */
+#portfolio .portfolioContent .card-body .mt-auto {
+    margin-top: auto !important;
+    padding-top: 30px;
+}
+
+#portfolio .portfolioContent .btn {
+    margin-top: 0;
+}
+
+/* Nouveau bandeau d'accueil QA */
+#home.hero-qa {
+    min-height: 100vh;
+    height: auto;
+    display: flex;
+    align-items: center;
+    padding: 120px 0 70px;
+    background: linear-gradient(135deg, #0D1B2A, #17324B 65%, #12473E);
+    color: white;
+}
+
+.hero-qa__copy {
+    text-align: left;
+}
+
+.hero-qa__eyebrow {
+    color: #70D4AE;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.hero-qa__title {
+    font-size: clamp(2.4rem, 4vw, 4rem);
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero-qa__lead {
+    font-size: 1.2rem;
+    color: #E0EAF1;
+    line-height: 1.7;
+}
+
+.hero-qa__sectors {
+    color: #B8C9D6;
+    margin-bottom: 30px;
+}
+
+.hero-qa__buttons {
+    margin-bottom: 45px;
+}
+
+.hero-qa__stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.hero-qa__stats dt {
+    font-size: 1.4rem;
+    color: white;
+}
+
+.hero-qa__stats dd {
+    font-size: 0.85rem;
+    color: #B8C9D6;
+}
+
+/* Carte de simulation des tests */
+.hero-qa__testcard {
+    background: #102437;
+    border: 1px solid #345468;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.2);
+    font-family: Consolas, monospace;
+}
+
+.hero-qa__testbar {
+    color: #C0CFDA;
+    border-bottom: 1px solid #345468;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.hero-qa__dots {
+    color: #70D4AE;
+    margin-right: 10px;
+}
+
+.hero-qa__testcard ul {
+    list-style: none;
+    padding: 0;
+}
+
+.hero-qa__testcard li {
+    padding: 10px 0;
+    color: white;
+}
+
+.hero-qa__testcard .ok::before {
+    content: "✓ ";
+    color: #70D4AE;
+}
+
+.hero-qa__testcard .fix::before {
+    content: "✗ → ✓ ";
+    color: #FACC15;
+}
+
+.hero-qa__testfoot {
+    color: #70D4AE;
+    border-top: 1px solid #345468;
+    padding-top: 15px;
+}
+
+/* Version mobile */
+@media (max-width: 576px) {
+    #home.hero-qa {
+        padding: 110px 0 50px;
+    }
+
+    .hero-qa__buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-qa__buttons .btn {
+        width: 100%;
+        max-width: 290px;
+    }
+}
+
+/* Fond de la section Mes projets */
+#portfolio {
+    background-color: #F2F6F8;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/* Fond de la section Contactez-moi */
+#contact {
+    background-color: #EAF1F5;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/* Supprimer les bandes blanches entre les sections */
+
+#skills {
+    margin-bottom: 0 !important;
+}
+
+#portfolio {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+#contact {
+    margin-top: 0 !important;
+}
+
+/* Supprimer la marge extérieure de À propos */
+#about {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+/* Typographie moderne des titres */
+.hero-qa__title,
+#about h2,
+#skills h2,
+#portfolio h2,
+#contact h2,
+.card-title,
+.contactColumn h3 {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.035em;
+}
+
+/* Titres principaux des sections */
+#about h2,
+#skills h2,
+#portfolio h2,
+#contact h2 {
+    font-size: clamp(1.8rem, 3vw, 2.3rem);
+}
+
+/* Titres des cartes */
+.card-title {
+    font-size: 1.35rem;
+    line-height: 1.4;
+}
+
+/* Typographie du menu de navigation */
+.navbar .navbar-nav .nav-link {
+    font-family: "Manrope", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    color: #FFFFFF;
+    transition: color 0.2s ease;
+}
+
+/* Effet au passage de la souris */
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link:focus {
+    color: #70D4AE;
+}
+
 
